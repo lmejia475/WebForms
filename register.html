@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registrarse</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="tarjeta tarjeta-angosta">
+    <div class="encabezado-auth">
+      <h1>Crear Cuenta</h1>
+      <p>Completa el formulario para registrarte</p>
+    </div>
+
+    <form action="#" method="post">
+      <div class="fila-formulario fila-apilada">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" required>
+      </div>
+
+      <div class="fila-formulario fila-apilada">
+        <label for="email">E-Mail</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="fila-formulario fila-apilada">
+        <label for="password">Contraseña</label>
+        <input type="password" id="password" name="password" required>
+      </div>
+
+      <div class="fila-formulario fila-apilada">
+        <label for="confirmar">Confirmar contraseña</label>
+        <input type="password" id="confirmar" name="confirmar" required>
+      </div>
+
+      <div class="fila-checkbox">
+        <input type="checkbox" id="terminos" name="terminos" required>
+        <label for="terminos">Acepto los términos y condiciones</label>
+      </div>
+
+      <button type="submit" class="boton-bloque">Registrarse</button>
+    </form>
+
+    <div class="pie-auth">
+      ¿Ya tienes cuenta? <a href="login.html">Inicia sesión aquí</a>
+    </div>
+  </div>
+</body>
+</html>

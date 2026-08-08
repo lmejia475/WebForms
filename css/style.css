@@ -1,0 +1,180 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #16215c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.tarjeta {
+  background: #f4f7fb;
+  border-radius: 12px;
+  width: 100%;
+  padding: 32px 40px 40px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.tarjeta-angosta {
+  max-width: 420px;
+}
+
+.tarjeta-ancha {
+  max-width: 720px;
+}
+
+fieldset {
+  border: none;
+  padding: 0;
+  margin: 0 0 28px;
+}
+
+legend {
+  padding: 0 0 16px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #16215c;
+  text-transform: uppercase;
+}
+
+.fila-formulario {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.fila-formulario label {
+  font-size: 14px;
+  color: #33415c;
+}
+
+.fila-apilada {
+  display: block;
+}
+
+.fila-apilada label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #33415c;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="tel"],
+select {
+  width: 100%;
+  padding: 10px 14px;
+  background: #ffffff;
+  border: 1px solid #a9bfe0;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #1f2a44;
+  outline: none;
+  font-family: inherit;
+}
+
+input:focus,
+select:focus {
+  border-color: #16215c;
+  border-width: 2px;
+  padding: 9px 13px;
+}
+
+.fila-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #33415c;
+  margin-bottom: 20px;
+}
+
+.fila-checkbox input {
+  width: auto;
+}
+
+.acciones-formulario {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+button {
+  background: #16215c;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 32px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #101847;
+}
+
+.boton-bloque {
+  width: 100%;
+}
+
+.encabezado-auth {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.encabezado-auth h1 {
+  font-size: 20px;
+  color: #16215c;
+  margin: 0 0 4px;
+}
+
+.encabezado-auth p {
+  font-size: 13px;
+  color: #6b7794;
+  margin: 0;
+}
+
+.pie-auth {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #6b7794;
+}
+
+.pie-auth a {
+  color: #16215c;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pie-auth a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 560px) {
+  .tarjeta {
+    padding: 24px 20px 28px;
+  }
+
+  .fila-formulario {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .acciones-formulario button {
+    width: 100%;
+  }
+}
